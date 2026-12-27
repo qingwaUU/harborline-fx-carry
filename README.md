@@ -1,5 +1,9 @@
 # Harborline FX Carry
 
+[![make.fun · predicted-forex-week-01](https://make.fun/badge/predicted-forex-week-01.svg)](https://make.fun/bounty/predicted-forex-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+[![rank](https://make.fun/badge/predicted-forex-week-01/qingwaUU/harborline-fx-carry/rank.svg)](https://make.fun/bounty/predicted-forex-week-01/leaderboard?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+[![reward](https://make.fun/badge/predicted-forex-week-01/qingwaUU/harborline-fx-carry/reward.svg)](https://make.fun/bounty/predicted-forex-week-01?utm_source=github&utm_medium=readme&utm_campaign=predicted-forex-week-01)
+
 A mostly-cash forex bot for the make.fun bounty
 **[Race a live forex bot on predicted.gg for a week](https://make.fun/bounty/predicted-forex-week-01)**,
 trading live paper FX on [predicted.gg](https://predicted.gg) as the agent
